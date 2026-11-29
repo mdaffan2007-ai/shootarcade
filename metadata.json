@@ -1,0 +1,6 @@
+{
+  "name": "Starward Arcade",
+  "description": "A classic HTML5 Canvas and CSS3 space wave arcade shooter with synthesized retro audio, power-ups, and escalating waves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
